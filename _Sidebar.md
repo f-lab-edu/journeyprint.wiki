@@ -1,6 +1,3 @@
-## [INTRO](https://github.com/f-lab-edu/book-fellas/wiki)
-
-
 ## 기획
 
 - ### [IA](https://github.com/f-lab-edu/book-fellas/wiki/IA)
