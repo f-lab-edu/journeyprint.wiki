@@ -1,1 +1,1 @@
-Welcome to the book-fellas wiki!
+<img width="1571" height="926" alt="image" src="https://github.com/user-attachments/assets/adea4fb6-13cc-4b3d-bf3e-d7cda2413e60" />
